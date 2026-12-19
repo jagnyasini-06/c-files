@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+	int num, i=2;
+	
+	printf("Enter a number: ");
+	scanf("%d", &num);
+	
+	printf("Even numbers up to %d are: \n",num);
+	while (i<=num){
+		printf("%d", i);
+		i += 2;
+	}
+	return 0;
+}
